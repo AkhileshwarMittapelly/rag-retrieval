@@ -1,0 +1,16 @@
+{"id": "c01", "text": "Full-time employees accrue 1.5 days of paid leave per month. Unused leave up to 12 days carries over into the next calendar year. Leave above that cap expires on 31 January."}
+{"id": "c02", "text": "Sick leave is limited to 10 days per year. A medical certificate is required for absences longer than 3 consecutive days. Managers must be notified before 10:00 AM on the first day of absence."}
+{"id": "c03", "text": "Employees may work remotely up to 2 days per week with manager approval. Remote work from outside the country requires approval from HR at least 30 days in advance."}
+{"id": "c04", "text": "Expenses above $50 require a receipt. Claims must be submitted within 30 days of the purchase through the Finance Portal. Claims over $500 need director approval."}
+{"id": "c05", "text": "Flights must be booked at least 14 days ahead in economy class. Hotel stays are capped at $180 per night in most cities and $250 in New York, London and Singapore."}
+{"id": "c06", "text": "All employees must complete the security awareness course every 12 months. New hires complete it within 14 days of joining. Failure to complete it results in account suspension."}
+{"id": "c07", "text": "Passwords must be at least 14 characters long and changed only when compromise is suspected. Multi-factor authentication is mandatory for the VPN, email and the code repository."}
+{"id": "c08", "text": "Suspected security incidents must be reported to the Security Desk within 1 hour at security@acme.example or extension 4411. Do not attempt to investigate or delete evidence."}
+{"id": "c09", "text": "Audit logs are retained for 90 days and then archived to cold storage for 7 years. Customer support recordings are deleted after 180 days unless a legal hold applies."}
+{"id": "c10", "text": "Every pull request needs at least 2 approvals before merging to main. Changes to the billing service also require sign-off from the Payments team lead."}
+{"id": "c11", "text": "Engineers on the on-call rotation receive a stipend of $300 per week. The primary on-call must acknowledge pages within 5 minutes. Escalate to the secondary after 15 minutes without response."}
+{"id": "c12", "text": "Performance reviews take place twice a year, in June and December. Ratings use a 5-point scale. Promotion cases are submitted by managers 6 weeks before the review cycle closes."}
+{"id": "c13", "text": "Primary caregivers receive 20 weeks of paid parental leave. Secondary caregivers receive 6 weeks. Leave must begin within 12 months of the birth or adoption."}
+{"id": "c14", "text": "Laptops are replaced every 36 months. Lost or stolen equipment must be reported to IT within 24 hours. Employees may not install software that is not on the approved list."}
+{"id": "c15", "text": "Archived audit logs are stored for 7 years. Customer support recordings are deleted after 180 days unless a legal hold applies. Requests to extend retention go to the Compliance team."}
+{"id": "c16", "text": "Claims must be submitted within 30 days of the purchase through the Finance Portal. Reimbursement is paid within 10 business days of approval."}
